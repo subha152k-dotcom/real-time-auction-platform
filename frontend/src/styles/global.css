@@ -1,0 +1,163 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#9c592a;
+    color:#c87272;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    background:#F4A261 !important;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+.navbar-brand,
+.nav-link{
+    color:rgb(232, 143, 143) !important;
+    font-weight:600;
+}
+
+.nav-link:hover{
+    color:#FFF7E6 !important;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card{
+    background:#87d69f !important;
+    border:none !important;
+    border-radius:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    transition:.3s;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+    border-radius:10px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#F4A261 !important;
+    border:none !important;
+}
+
+.btn-primary:hover{
+    background:#E76F51 !important;
+}
+
+.btn-warning{
+    background:#FFB84D !important;
+    border:none !important;
+    color:white !important;
+}
+
+.btn-warning:hover{
+    background:#F59E0B !important;
+}
+
+.btn-danger{
+    background:#E76F51 !important;
+    border:none !important;
+}
+
+.btn-danger:hover{
+    background:#D8573B !important;
+}
+
+.btn-secondary{
+    background:#F6C28B !important;
+    border:none !important;
+    color:white !important;
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+.form-control,
+.form-select{
+    border-radius:12px;
+    border:2px solid #F8C8A2;
+    background:white;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#F4A261;
+    box-shadow:none;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badge{
+    padding:8px 12px;
+    border-radius:10px;
+}
+
+.bg-success{
+    background:#8BC34A !important;
+}
+
+.bg-warning{
+    background:#FFB84D !important;
+    color:white !important;
+}
+
+.bg-danger{
+    background:#E76F51 !important;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.table{
+    background:white;
+}
+
+.table thead{
+    background:#F4A261;
+    color:white;
+}
+
+/* ===========================
+   ALERT
+=========================== */
+
+.alert{
+    border:none;
+    border-radius:12px;
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1,h2,h3,h4,h5{
+    color:#444;
+    font-weight:700;
+}
